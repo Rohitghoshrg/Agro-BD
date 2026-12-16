@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=Agro-BD%20%F0%9F%8C%BE&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Agriculture%20support%20app%20for%20the%20farmers%20of%20Bangladesh&descSize=17&descAlignY=72" alt="Agro-BD 🌾"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:134E5E,50:2E7D32,100:71B280&height=170&section=header&text=Agro-BD%20%F0%9F%8C%BE&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Agriculture%20support%20app%20for%20the%20farmers%20of%20Bangladesh&descSize=17&descAlignY=72" alt="Agro-BD 🌾"/>
 </p>
 
 
@@ -33,14 +33,14 @@ Project files and documentation for AgroBD, including:
 - 📄 `DocLine_Project_Proposal.pdf` — project proposal
 - 📄 `TaskTrail.pdf` — task trail
 
-## 🌠 Roadmap
+##  Roadmap
 - 🌦️ Weather & crop advisory features
 - 🛒 Farmer marketplace integration
 - 🤖 AI-powered crop guidance
 
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -48,5 +48,5 @@ Project files and documentation for AgroBD, including:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:134E5E,50:2E7D32,100:71B280&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
